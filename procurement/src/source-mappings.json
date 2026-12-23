@@ -1,0 +1,726 @@
+[
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "tea-leaves/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/tea-leaves/",
+    "label": "茶葉：營業用茶葉",
+    "internalCategoryIds": [
+      "CAT-001"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-9/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-9/",
+    "label": "茶葉：茶葉／茶包／萃茶包",
+    "internalCategoryIds": [
+      "CAT-001"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-186/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-186/",
+    "label": "茶葉：花草／水果／五穀茶",
+    "internalCategoryIds": [
+      "CAT-001"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-10/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-10/",
+    "label": "茶葉：罐裝／禮盒",
+    "internalCategoryIds": [
+      "CAT-001"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-5965/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-5965/",
+    "label": "茶葉：冷泡茶",
+    "internalCategoryIds": [
+      "CAT-001"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "coffeebeans/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/coffeebeans/",
+    "label": "咖啡：咖啡豆",
+    "internalCategoryIds": [
+      "CAT-001"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-38/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-38/",
+    "label": "咖啡：濾掛／即溶",
+    "internalCategoryIds": [
+      "CAT-001"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-37/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-37/",
+    "label": "咖啡：濾紙／豆匙／拉花杯／周邊",
+    "internalCategoryIds": [
+      "CAT-007",
+      "CAT-008"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-36/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-36/",
+    "label": "咖啡：咖啡壺／手沖壺／設備",
+    "internalCategoryIds": [
+      "CAT-008",
+      "CAT-010"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-44/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-44/",
+    "label": "飲冰：萬事達飲品配料",
+    "internalCategoryIds": [
+      "CAT-002"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-54/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-54/",
+    "label": "飲冰：蜂蜜／風味果汁糖漿",
+    "internalCategoryIds": [
+      "CAT-002"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-239/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-239/",
+    "label": "飲冰：糖類／果糖／砂糖",
+    "internalCategoryIds": [
+      "CAT-002",
+      "CAT-004"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-51/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-51/",
+    "label": "飲冰：話梅／蜜餞／配料",
+    "internalCategoryIds": [
+      "CAT-002"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "dairy-creamer/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/dairy-creamer/",
+    "label": "飲冰：奶水／奶精／煉乳／植物奶",
+    "internalCategoryIds": [
+      "CAT-002",
+      "CAT-005"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-52/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-52/",
+    "label": "飲冰：果醬／淋醬／果泥／水果罐頭",
+    "internalCategoryIds": [
+      "CAT-002",
+      "CAT-004"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-221/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-221/",
+    "label": "飲冰：沖泡飲品",
+    "internalCategoryIds": [
+      "CAT-002"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-26/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-26/",
+    "label": "中西餐：油醋／佐料／醬包",
+    "internalCategoryIds": [
+      "CAT-003"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-2435/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-2435/",
+    "label": "中西餐：鹽／味精／滷包／藥材",
+    "internalCategoryIds": [
+      "CAT-003"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-21/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-21/",
+    "label": "中西餐：胡椒／咖哩／辛香料／辣醬",
+    "internalCategoryIds": [
+      "CAT-003"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-46/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-46/",
+    "label": "中西餐：炸粉／調理粉／高湯",
+    "internalCategoryIds": [
+      "CAT-003"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-47/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-47/",
+    "label": "中西餐：拌醬／香鬆／海苔／罐頭",
+    "internalCategoryIds": [
+      "CAT-003"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-5895/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-5895/",
+    "label": "中西餐：火鍋料",
+    "internalCategoryIds": [
+      "CAT-003",
+      "CAT-005"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-48/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-48/",
+    "label": "中西餐：米麵",
+    "internalCategoryIds": [
+      "CAT-003"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-3922/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-3922/",
+    "label": "中西餐：南北雜貨",
+    "internalCategoryIds": [
+      "CAT-003"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-57/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-57/",
+    "label": "烘焙：麵粉／烘焙粉",
+    "internalCategoryIds": [
+      "CAT-004"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-56/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-56/",
+    "label": "烘焙：食品添加物",
+    "internalCategoryIds": [
+      "CAT-004"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-22/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-22/",
+    "label": "烘焙：抹醬果醬／乳椰製品",
+    "internalCategoryIds": [
+      "CAT-004",
+      "CAT-005"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-5893/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-5893/",
+    "label": "烘焙：半成品／果乾／堅果",
+    "internalCategoryIds": [
+      "CAT-004",
+      "CAT-005"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "moon-festival/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/moon-festival/",
+    "label": "烘焙：餡料／鹹蛋黃",
+    "internalCategoryIds": [
+      "CAT-004"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-387/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-387/",
+    "label": "烘焙：糖",
+    "internalCategoryIds": [
+      "CAT-004"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-2436/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-2436/",
+    "label": "烘焙：棉花糖／麥芽糖／麵包絲",
+    "internalCategoryIds": [
+      "CAT-004"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-157/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-157/",
+    "label": "烘焙：巧克力／裝飾",
+    "internalCategoryIds": [
+      "CAT-004"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "cookies/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/cookies/",
+    "label": "烘焙：餅乾／手指餅乾",
+    "internalCategoryIds": [
+      "CAT-004"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-58/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-58/",
+    "label": "烘焙：布丁／凍粉",
+    "internalCategoryIds": [
+      "CAT-004"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-60/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-60/",
+    "label": "烘焙：烤盤／吐司模／水果條",
+    "internalCategoryIds": [
+      "CAT-008"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-61/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-61/",
+    "label": "烘焙：免洗烤杯／烘焙紙／器具／粉篩",
+    "internalCategoryIds": [
+      "CAT-007",
+      "CAT-008"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-2201/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-2201/",
+    "label": "烘焙：鳳梨酥圈／慕斯圈／壓模",
+    "internalCategoryIds": [
+      "CAT-008"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-2200/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-2200/",
+    "label": "烘焙：擀麵棍／刷具／刮抹切刀",
+    "internalCategoryIds": [
+      "CAT-008"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-3143/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-3143/",
+    "label": "烘焙：派對餐具／蛋糕盒／包材",
+    "internalCategoryIds": [
+      "CAT-007",
+      "CAT-008"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-67/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-67/",
+    "label": "冷藏冷凍：冷凍食品",
+    "internalCategoryIds": [
+      "CAT-005"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-63/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-63/",
+    "label": "冷藏冷凍：冷藏食品",
+    "internalCategoryIds": [
+      "CAT-005"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-6151/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-6151/",
+    "label": "冷藏冷凍：水果／果汁冰品",
+    "internalCategoryIds": [
+      "CAT-005"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-6150/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-6150/",
+    "label": "冷藏冷凍：麵包／包子",
+    "internalCategoryIds": [
+      "CAT-005"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-5901/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-5901/",
+    "label": "冷藏冷凍：餅皮／雞塊／薯條",
+    "internalCategoryIds": [
+      "CAT-005"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-23/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-23/",
+    "label": "冷藏冷凍：乳製品／奶油／乳酪",
+    "internalCategoryIds": [
+      "CAT-005"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-62/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-62/",
+    "label": "冷藏冷凍：麵條／年糕／堅果",
+    "internalCategoryIds": [
+      "CAT-005",
+      "CAT-004"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-24/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-24/",
+    "label": "餐具設備：器具／鍋具／吸油紙",
+    "internalCategoryIds": [
+      "CAT-007",
+      "CAT-008"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "papercup/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/papercup/",
+    "label": "餐具設備：營業用紙杯",
+    "internalCategoryIds": [
+      "CAT-007"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-71/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-71/",
+    "label": "餐具設備：吸管／包裝／封口膜／杯架",
+    "internalCategoryIds": [
+      "CAT-007"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-5953/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-5953/",
+    "label": "餐具設備：植纖免洗餐具",
+    "internalCategoryIds": [
+      "CAT-007"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "commercial-tableware/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/commercial-tableware/",
+    "label": "餐具設備：免洗餐具／餐盒包裝",
+    "internalCategoryIds": [
+      "CAT-007"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-68/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-68/",
+    "label": "餐具設備：吧台器具／茶具",
+    "internalCategoryIds": [
+      "CAT-008",
+      "CAT-010"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-70/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-70/",
+    "label": "餐具設備：裝飾配件／焗烤餐盒",
+    "internalCategoryIds": [
+      "CAT-007",
+      "CAT-008"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-73/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-73/",
+    "label": "餐具設備：清潔／保鮮脫氧／冰磚",
+    "internalCategoryIds": [
+      "CAT-009"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-74/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-74/",
+    "label": "餐具設備：廚師服／口罩／手套／書籍",
+    "internalCategoryIds": [
+      "CAT-009"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-72/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-72/",
+    "label": "餐具設備：機器設備",
+    "internalCategoryIds": [
+      "CAT-010"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-807/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-807/",
+    "label": "調酒器具：紅酒杯與調酒用具",
+    "internalCategoryIds": [
+      "CAT-008"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-79/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-79/",
+    "label": "素食：素料／素肉／純素製品",
+    "internalCategoryIds": [
+      "CAT-006",
+      "CAT-005"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  },
+  {
+    "source": "kainan-food.com.tw",
+    "sourcePath": "showlist-3126/",
+    "sourceCategoryUrl": "https://www.kainan-food.com.tw/cht/productm/showlist-3126/",
+    "label": "素食：素食油品／調味醬",
+    "internalCategoryIds": [
+      "CAT-006",
+      "CAT-003"
+    ],
+    "mappingVersion": "1.0",
+    "observedAt": "2026-12-23",
+    "status": "reference_only"
+  }
+]
